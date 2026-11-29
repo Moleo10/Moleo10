@@ -19,23 +19,22 @@
 ### 🛠️ Tech stack
 - **Networking:** TCP/IP · Routing & Switching · Python network automation (Netmiko, Jinja2) · Ansible (learning)
 - **Languages:** Python · PHP · C# · JavaScript · SQL
-- **Web:** Laravel · HTML/CSS/JS · Bootstrap · Firebase · Netlify
+- **Web:** Laravel · FastAPI · HTML/CSS/JS · Bootstrap · Firebase · Netlify · Docker
 - **AI:** Claude API · LLM-powered bots & agents · AI media tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,cs,js,html,css,mysql,firebase,netlify,git,linux" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,cs,js,html,css,mysql,firebase,docker,git,linux" />
 </p>
 
 ### 📌 Featured projects
 | Project | What it is | Stack |
 |---|---|---|
 | 🤖 [**NetOps AI Assistant**](https://github.com/Moleo10/netops-ai-assistant) | Reads Cisco `show` output, detects duplex mismatch, CRC errors, stuck OSPF and L2 loops, then Claude explains the root causes and an action plan (EN/AR) | Python · Claude API · Rich |
-| 🦅 [**Saqer AI Secretary**](https://github.com/Moleo10/saqer-ai-secretary) | Private AI personal secretary with a cinematic office UI, conversation memory, fail-closed auth and brute-force lockout | FastAPI · Claude API · Docker |
 | 🛰️ [**Network Automation Lab**](https://github.com/Moleo10/network-automation-lab) | Network-as-code: Jinja2 config generation, facts, backups, security compliance audit and automatic drift remediation | Python · Netmiko · Jinja2 |
 | 🧮 [**Subnet Planner**](https://github.com/Moleo10/subnet-planner) | VLSM designer and IPv4 calculator with Cisco config export ([live demo](https://moleo10.github.io/subnet-planner/)) | JavaScript · GitHub Pages |
 | 💌 [**Marhaba Invitations**](https://github.com/Moleo10/marhaba) | Commercial e-invitation platform with RSVP and QR gate check-in, used at real events ([live](https://marhabainvitations.com)) | JS · Firebase · Netlify |
 | 📦 [**Supply Chain Application**](https://github.com/Moleo10/supply-chain-app) | Graduation project (team of 6): admin, supplier and customer portals, inventory and orders. I later hardened it: fixed privilege escalation and IDOR issues and added 40 tests | Laravel · MySQL · Bootstrap |
-| ⚖️ [**Haqak (حقّك)**](https://github.com/Moleo10/haqak) | Saudi labor-law calculators: end-of-service, overtime, leave, notice period ([live](https://inspiring-halva-d196f9.netlify.app)) | HTML · JS · SEO |
+| 🦅 [**Saqer AI Secretary**](https://github.com/Moleo10/saqer-ai-secretary) | Private AI personal secretary with a cinematic office UI, conversation memory, fail-closed auth and brute-force lockout | FastAPI · Claude API · Docker |
 
 ### 📊 GitHub stats
 <p>
