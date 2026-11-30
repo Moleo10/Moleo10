@@ -36,11 +36,5 @@
 | 📦 [**Supply Chain Application**](https://github.com/Moleo10/supply-chain-app) | Graduation project (team of 6): admin, supplier and customer portals, inventory and orders. I later hardened it: fixed privilege escalation and IDOR issues and added 40 tests | Laravel · MySQL · Bootstrap |
 | 🦅 [**Saqer AI Secretary**](https://github.com/Moleo10/saqer-ai-secretary) | Private AI personal secretary with a cinematic office UI, conversation memory, fail-closed auth and brute-force lockout | FastAPI · Claude API · Docker |
 
-### 📊 GitHub stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Moleo10&show_icons=true&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moleo10&layout=compact&hide_border=true" />
-</p>
-
 ---
 <p align="center">🇸🇦 Based in Saudi Arabia · Open to opportunities in networking, infrastructure & AI</p>
