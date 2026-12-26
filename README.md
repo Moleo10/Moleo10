@@ -2,7 +2,7 @@
 <h3 align="center">IT Graduate · Networking & AI · Building real products that people actually use</h3>
 
 <p align="center">
-  <a href="https://moleo10.github.io/"><img src="https://img.shields.io/badge/Interactive%20CV-moleo10.github.io-7C5CFF?style=for-the-badge&logo=playstation&logoColor=white"/></a>
+  <a href="https://moleo10.github.io/"><img src="https://img.shields.io/badge/Interactive%20CV-moleo10.github.io-7C5CFF?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/m-saqer-almutairi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://huggingface.co/Msaqerit"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
   <a href="https://marhabainvitations.com"><img src="https://img.shields.io/badge/Live%20Product-Marhaba-8B5E3C?style=for-the-badge"/></a>
