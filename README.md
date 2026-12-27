@@ -5,7 +5,7 @@
   <a href="https://moleo10.github.io/"><img src="https://img.shields.io/badge/View%20my%20CV-7C5CFF?style=for-the-badge&logo=googledocs&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/m-saqer-almutairi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:msaqer.it@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://huggingface.co/Msaqerit"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
+  <a href="https://wa.me/966536834142"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
 <p align="center">
