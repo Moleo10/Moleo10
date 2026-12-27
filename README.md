@@ -28,7 +28,6 @@
 - **Networking:** TCP/IP · Routing & Switching · Python network automation (Netmiko, Jinja2)
 - **Languages:** Python · JavaScript · PHP · C# · SQL
 - **Back-end & tools:** Laravel · ASP.NET Core · FastAPI · Firebase · Docker · Git
-- **AI:** Claude API · LLM-powered bots & agents · AI media tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,php,laravel,cs,dotnet,fastapi,firebase,docker,git,linux" />
