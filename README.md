@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mohammed Saqer Almutairi 👋</h1>
-<h3 align="center">IT Graduate · Networking & AI · Building real products that people actually use</h3>
+<h3 align="center">IT Graduate · Data Analysis · UI Design · Networking<br/>I turn raw data into dashboards, and ideas into interfaces people enjoy using</h3>
 
 <p align="center">
   <a href="https://moleo10.github.io/"><img src="https://img.shields.io/badge/View%20my%20CV-7C5CFF?style=for-the-badge&logo=googledocs&logoColor=white"/></a>
@@ -17,19 +17,21 @@
 
 ### 🧑‍💻 About me
 - 🎓 B.Sc. in Information Technology — **Saudi Electronic University** (College of Computing & Informatics)
-- 🏢 Cooperative training at the **National Center for Environmental Compliance**
-- 🌐 Focused on **network engineering & automation** and **applied AI**
-- 📜 **CompTIA Network+** certified · currently preparing for **CCNA**
-- 🚀 I like shipping: several of my projects are live and used by real users
+- 📊 **Data analysis:** at the **National Center for Environmental Compliance** I turn raw operational data into Power BI dashboards, reports and tracking tools that support decisions
+- 🎨 **UI design:** I design and build interfaces end to end, from bilingual Arabic/English RTL layouts to interactive, game-like experiences (see [my CV](https://moleo10.github.io/))
+- 🌐 **Networking:** **CompTIA Network+** certified, preparing for **CCNA**, and I automate network tasks with Python
+- 🚀 **I ship:** several of my products are live and used by real people
 
 ### 🛠️ Tech stack
-- **Networking:** TCP/IP · Routing & Switching · Python network automation (Netmiko, Jinja2) · Ansible (learning)
-- **Languages:** Python · PHP · C# · JavaScript · SQL
-- **Web:** Laravel · FastAPI · HTML/CSS/JS · Bootstrap · Firebase · Netlify · Docker
+- **Data:** Power BI · Power Query · Excel (advanced) · Python (pandas) · SQL · data modeling & cleaning
+- **UI & front-end:** HTML · CSS · JavaScript · responsive & RTL design · animation · dashboard design
+- **Networking:** TCP/IP · Routing & Switching · Python network automation (Netmiko, Jinja2)
+- **Languages:** Python · JavaScript · PHP · C# · SQL
+- **Back-end & tools:** Laravel · ASP.NET Core · FastAPI · Firebase · Docker · Git
 - **AI:** Claude API · LLM-powered bots & agents · AI media tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,cs,js,html,css,mysql,firebase,docker,git,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,php,laravel,cs,dotnet,fastapi,firebase,docker,git,linux" />
 </p>
 
 ### 🟢 Try it live
@@ -51,4 +53,4 @@
 | 🦅 [**Saqer AI Secretary**](https://github.com/Moleo10/saqer-ai-secretary) | Private AI personal secretary with a cinematic office UI, conversation memory, fail-closed auth and brute-force lockout | FastAPI · Claude API · Docker |
 
 ---
-<p align="center">🇸🇦 Based in Saudi Arabia · Open to opportunities in networking, infrastructure & AI</p>
+<p align="center">🇸🇦 Based in Saudi Arabia · Open to opportunities in data analysis, front-end & UI, and IT infrastructure</p>
