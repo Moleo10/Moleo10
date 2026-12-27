@@ -37,7 +37,7 @@
 |---|---|---|
 | 🎮 | [**Interactive CV**](https://moleo10.github.io/) | Browse my projects as game covers, unlock achievements, play a 30-second mini-game |
 | 🧮 | [**Subnet Planner**](https://moleo10.github.io/subnet-planner/) | Design a VLSM network and export the Cisco config |
-| ⚖️ | [**Haqak · Saudi labor calculators**](https://inspiring-halva-d196f9.netlify.app/) | Calculate end-of-service, annual leave, overtime and notice period (Arabic) |
+| 🤖 | [**NetOps AI Assistant · sample report**](https://github.com/Moleo10/netops-ai-assistant/blob/main/docs/sample-report.md) | See a real diagnosis: duplex mismatch, CRC errors and a stuck OSPF neighbour found and explained with an action plan |
 | 💌 | [**Marhaba Invitations**](https://marhabainvitations.com) | A commercial e-invitation product with RSVP and QR check-in, used at real events |
 
 ### 📌 Featured projects
