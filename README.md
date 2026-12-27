@@ -2,10 +2,15 @@
 <h3 align="center">IT Graduate · Networking & AI · Building real products that people actually use</h3>
 
 <p align="center">
-  <a href="https://moleo10.github.io/"><img src="https://img.shields.io/badge/Interactive%20CV-moleo10.github.io-7C5CFF?style=for-the-badge"/></a>
+  <a href="https://moleo10.github.io/"><img src="https://img.shields.io/badge/View%20my%20CV-7C5CFF?style=for-the-badge&logo=googledocs&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/m-saqer-almutairi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:msaqer.it@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://huggingface.co/Msaqerit"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/></a>
-  <a href="https://marhabainvitations.com"><img src="https://img.shields.io/badge/Live%20Product-Marhaba-8B5E3C?style=for-the-badge"/></a>
+</p>
+
+<p align="center">
+  <a href="https://moleo10.github.io/"><img src="https://moleo10.github.io/assets/og.png" width="760" alt="My interactive CV, designed as a game console home screen"/></a>
+  <br/><sub>👆 My CV, designed as a game console home screen. Click to play.</sub>
 </p>
 
 ---
@@ -26,6 +31,14 @@
 <p>
   <img src="https://skillicons.dev/icons?i=python,fastapi,php,laravel,cs,js,html,css,mysql,firebase,docker,git,linux" />
 </p>
+
+### 🟢 Try it live
+| | Live | What you can do |
+|---|---|---|
+| 🎮 | [**Interactive CV**](https://moleo10.github.io/) | Browse my projects as game covers, unlock achievements, play a 30-second mini-game |
+| 🧮 | [**Subnet Planner**](https://moleo10.github.io/subnet-planner/) | Design a VLSM network and export the Cisco config |
+| ⚖️ | [**Haqak · Saudi labor calculators**](https://inspiring-halva-d196f9.netlify.app/) | Calculate end-of-service, annual leave, overtime and notice period (Arabic) |
+| 💌 | [**Marhaba Invitations**](https://marhabainvitations.com) | A commercial e-invitation product with RSVP and QR check-in, used at real events |
 
 ### 📌 Featured projects
 | Project | What it is | Stack |
